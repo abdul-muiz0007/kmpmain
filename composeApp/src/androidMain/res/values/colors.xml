@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--Brand colors-->
+    <!--    <color name="colorPrimary">#272b64</color>-->
+    <color name="colorPrimary">#335166</color>
+    <color name="colorPrimary2">#4E6D83</color>
+    <color name="colorPrimaryDark">#2e4152</color>
+    <color name="primaryShade">#f5f9fc</color>
+    <color name="colorAccent">#b18c4a</color>
+    <color name="colorAccentLight">#debe7e</color>
+    <color name="accentShade">#fff8e1</color>
+    <color name="grey">#e5e5ea</color>
+    <color name="colorProgress">#ffffbb33</color>
+    <color name="green">#008000</color>
+    <color name="orange">#FFA500</color>
+    <color name="red">#FF0000</color>
+
+    <!--Onfido colors-->
+</resources>

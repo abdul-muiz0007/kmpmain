@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/leads_all"
+        android:title="All" />
+    <item
+        android:id="@+id/leads_new"
+        android:title="New" />
+    <item
+        android:id="@+id/leads_contacted"
+        android:title="Contacted" />
+    <item
+        android:id="@+id/leads_qualified"
+        android:title="Qualified" />
+    <item
+        android:id="@+id/leads_won"
+        android:title="Won" />
+    <item
+        android:id="@+id/leads_lost"
+        android:title="Lost" />
+
+</menu>

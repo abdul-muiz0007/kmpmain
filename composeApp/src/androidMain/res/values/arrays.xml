@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="wordsArray">
+        <item>Admin</item>
+        <item>Sales</item>
+        <item>Manager</item>
+    </string-array>
+
+    <string-array name="status">
+        <item>New</item>
+        <item>Contacted</item>
+        <item>Qualified</item>
+        <item>Won</item>
+        <item>Lost</item>
+    </string-array>
+
+</resources>
